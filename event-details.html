@@ -1,0 +1,236 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EventEase | Event Details</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <div class="logo">Event<span>Ease</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="my-bookings.html">My Bookings</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="events.html" class="btn-primary">Book Now</a>
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main class="page-main">
+  <section class="events-section">
+    <div class="container">
+      <a href="events.html" class="back-link">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        Back to Events
+      </a>
+
+      <div id="event-not-found" class="not-found" style="display:none;">
+        <p>Event not found</p>
+        <a href="events.html" class="btn-primary">Back to Events</a>
+      </div>
+
+      <div id="event-detail" class="event-detail" style="display:none;">
+        <div class="detail-banner">
+          <img id="detail-banner-img" src="" alt="Event banner" width="800" height="340">
+          <div class="detail-banner-overlay"></div>
+          <div class="detail-banner-content">
+            <span class="detail-banner-category" id="detail-category"></span>
+            <h1 id="detail-title"></h1>
+            <div class="detail-banner-chips">
+              <span class="detail-chip" id="detail-date-chip"></span>
+              <span class="detail-chip" id="detail-time-chip"></span>
+              <span class="detail-chip" id="detail-location-chip"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="event-detail-layout">
+<div class="detail-left">
+  <h3 class="about-this-event-heading">About this event</h3>
+  <p id="detail-description"></p>
+  <div class="info-tiles">
+    <div class="info-tile">
+      <div class="tile-icon">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      </div>
+      <span class="tile-label">Date</span>
+      <span class="tile-value" id="detail-date"></span>
+    </div>
+    <div class="info-tile">
+      <div class="tile-icon">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      </div>
+      <span class="tile-label">Time</span>
+      <span class="tile-value" id="detail-time"></span>
+    </div>
+    <div class="info-tile">
+      <div class="tile-icon">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21"/></svg>
+      </div>
+      <span class="tile-label">Venue</span>
+      <span class="tile-value" id="detail-location"></span>
+    </div>
+  </div>
+  <section class="why-attend">
+    <div class="why-attend-item">
+      <div class="tick-icon">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+      </div>
+      <h4>Meet professionals</h4>
+      <p>Connect with industry experts and like-minded attendees.</p>
+    </div>
+    <div class="why-attend-item">
+      <div class="tick-icon">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+      </div>
+      <h4>Network with students</h4>
+      <p>Build connections with students from top universities.</p>
+    </div>
+    <div class="why-attend-item">
+      <div class="tick-icon">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+      </div>
+      <h4>Limited seats</h4>
+      <p>Register early to secure your spot at the event.</p>
+    </div>
+  </section>
+</div>
+
+            <div class="detail-right">
+              <div class="seat-tracker" id="event-seat-tracker" style="display:none;">
+                <div class="seat-tracker-header">
+                  <span>Seats Remaining</span>
+                  <span id="seat-count-text">50 / 50</span>
+                </div>
+                <div class="seat-progress-bg">
+                  <div class="seat-progress-fill" id="seat-progress-fill" style="width:100%;"></div>
+                </div>
+              </div>
+              <div class="ticket-card">
+                <h3>Ticket Options</h3>
+                <div class="ticket-grid" id="ticket-grid"></div>
+                <a id="book-btn" href="book.html?id=" class="btn-primary book-btn-detail">Book Tickets</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="detail-bottom-grid">
+            <div class="detail-left-info">
+              <h3>Event Schedule &amp; Guidelines</h3>
+              <div class="schedule-list">
+                <div class="schedule-item">
+                  <span class="sch-badge">30 Mins Before</span>
+                  <div>
+                    <strong>Gates Open &amp; QR Check-in</strong>
+                    <p>Present your printed or digital EventEase QR ticket at the entrance.</p>
+                  </div>
+                </div>
+                <div class="schedule-item">
+                  <span class="sch-badge">Main Session</span>
+                  <div>
+                    <strong>Keynote, Live Session &amp; Q&amp;A</strong>
+                    <p>Interactive session with speakers, refreshments, and live networking.</p>
+                  </div>
+                </div>
+                <div class="schedule-item">
+                  <span class="sch-badge">Important</span>
+                  <div>
+                    <strong>Venue &amp; Entry Policy</strong>
+                    <p>Bring a valid Student ID or CNIC. Outside food and drinks are not allowed.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <section class="related-section">
+              <h2 >You May Also Like</h2>
+              <div class="event-grid" id="related-events"></div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer >
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">Event<span>Ease</span></a>
+          <p>EventEase is a student-built event management and ticket booking website. Discover concerts, workshops, seminars and university events in one place, check every detail and book in minutes.</p>
+          <p class="footer-built">Built with HTML, CSS and JavaScript as an ICT project at IoBM, Karachi.</p>
+          <div class="footer-social">
+            <h4>Follow us</h4>
+            <div class="footer-social-icons">
+              <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+              <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="17.5" x2="17.51" y2="17.5"/></svg></a>
+              <a href="#" aria-label="X"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+              <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+              <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A2.78 2.78 0 0 0 1 9.87a2.78 2.78 0 0 0 1.94 2C5.12 18 12 18 12 18s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2A2.78 2.78 0 0 0 23 14.13a2.78 2.78 0 0 0-1.94-2z"/><polygon points="10 15 15 12 10 9"/></svg></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="my-bookings.html">My Bookings</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="events.html?category=concert">Concerts</a></li>
+            <li><a href="events.html?category=workshop">Workshops</a></li>
+            <li><a href="events.html?category=seminar">Seminars</a></li>
+            <li><a href="events.html?category=university">University</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Help</h4>
+          <ul>
+            <li><a href="faq.html">How to book</a></li>
+            <li><a href="faq.html">Cancel a booking</a></li>
+            <li><a href="my-bookings.html">Find my booking</a></li>
+            <li><a href="contact.html">Report a problem</a></li>
+            <li><a href="about.html">Meet the team</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-contact">
+          <h4>Contact Us</h4>
+          <div class="contact-item"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21"/></svg><a href="#">Institute of Business Management (IoBM), Korangi Creek, Karachi, Pakistan</a></div>
+          <div class="contact-item"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2"/></svg><a href="mailto:hello@eventease.example">hello@eventease.example</a></div>
+          <div class="contact-item"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h10a2 2 0 0 1 2 2v10l-5-5-5 5V7a2 2 0 0 1 2-2z"/></svg><a href="tel:+923000000000">+92 300 0000000</a></div>
+          <div class="contact-item"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Mon–Sat, 9 AM – 6 PM</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>Â© 2026 EventEase Â· ICT Project Â· Shuti Bai, Om Kumar &amp; Akshat Damani Â· Computer Engineering, IoBM Â· Submitted to Sir Musab</div>
+        <div class="footer-note">Bookings are saved in your browser only. No online payment is taken.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/booking.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/event-details.js"></script>
+</body>
+</html>
+
+

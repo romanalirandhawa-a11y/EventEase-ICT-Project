@@ -1,0 +1,242 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EventEase | Book Events in Karachi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <div class="logo">Event<span>Ease</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="my-bookings.html">My Bookings</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="events.html" class="btn-primary">Book Now</a>
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main class="page-main">
+  <section class="hero page-header-glow">
+    <div class="hero-bg">
+      <img src="images/hero.jpg" alt="EventEase hero banner" width="1200" height="800" fetchpriority="high">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1>
+  <span class="word-flip-box">
+    <span class="word-flip-list">
+      <span>Concerts</span>
+      <span>Workshops</span>
+      <span>Seminars</span>
+      <span>Festivals</span>
+      <span>Concerts</span>
+    </span>
+  </span>
+  <br>Book Your Next Event in Karachi
+</h1>
+          <p class="tagline">Discover concerts, workshops, seminars, and university events near you.</p>
+          <div class="hero-actions">
+            <a href="events.html" class="btn-primary">Browse Events</a>
+            <a href="#how-it-works" class="btn-secondary">How It Works</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <strong id="stat-events">0</strong>
+              <span>Upcoming Events</span>
+            </div>
+            <div class="stat">
+              <strong>4</strong>
+              <span>Categories</span>
+            </div>
+            <div class="stat">
+              <strong>Easy</strong>
+              <span>Booking</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-search">
+          <div class="search-card">
+            <h3>Find an event</h3>
+            <p class="search-subtitle">Search by name or choose a category.</p>
+            <form id="hero-search-form">
+              <div class="search-input-wrapper">
+                <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <input type="text" id="hero-search-input" placeholder="Search events, e.g. Jazz">
+              </div>
+              <select id="hero-category-select">
+                <option value="">All categories</option>
+                <option value="concert">Concerts</option>
+                <option value="workshop">Workshops</option>
+                <option value="seminar">Seminars</option>
+                <option value="university">University</option>
+              </select>
+              <button type="submit" class="btn-primary">Search Events</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="live-ticker">
+    <div class="ticker-track">
+      <span>★ SUFI NIGHT LIVE &nbsp;&bull;&nbsp; ★ KARACHI JAZZ FEST &nbsp;&bull;&nbsp; ★ WEB DEVELOPMENT BOOTCAMP &nbsp;&bull;&nbsp; ★ STARTUP TECH SEMINAR &nbsp;&bull;&nbsp; ★ IOBM CAMPUS EXPO &nbsp;&bull;&nbsp; ★ BOOK TICKETS IN SECONDS &nbsp;&bull;&nbsp; </span>
+      <span>★ SUFI NIGHT LIVE &nbsp;&bull;&nbsp; ★ KARACHI JAZZ FEST &nbsp;&bull;&nbsp; ★ WEB DEVELOPMENT BOOTCAMP &nbsp;&bull;&nbsp; ★ STARTUP TECH SEMINAR &nbsp;&bull;&nbsp; ★ IOBM CAMPUS EXPO &nbsp;&bull;&nbsp; ★ BOOK TICKETS IN SECONDS &nbsp;&bull;&nbsp; </span>
+    </div>
+  </div>
+
+  <section class="categories">
+    <div class="container">
+      <h2 class="section-title">Explore Categories</h2>
+      <p class="section-subtitle">Choose your interest and find events happening near you.</p>
+      <div class="category-grid">
+        <a href="events.html?category=concert" class="category-card" data-category="concert">
+          <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="15" r="9"/><circle cx="10.5" cy="15.5" r="1"/></svg>
+          <h3>Concerts</h3>
+          <p>Live music and performances</p>
+        </a>
+        <a href="events.html?category=workshop" class="category-card" data-category="workshop">
+          <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          <h3>Workshops</h3>
+          <p>Hands-on learning sessions</p>
+        </a>
+        <a href="events.html?category=seminar" class="category-card" data-category="seminar">
+          <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          <h3>Seminars</h3>
+          <p>Expert talks and insights</p>
+        </a>
+        <a href="events.html?category=university" class="category-card" data-category="university">
+          <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M22 4l-10 6L2 4"/><circle cx="12" cy="10" r="1"/></svg>
+          <h3>University Events</h3>
+          <p>Campus fairs and expos</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="featured-events">
+    <div class="container">
+      <h2 class="section-title">Featured Events</h2>
+      <div class="event-grid" id="featured-events"></div>
+    </div>
+  </section>
+
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <h2 class="section-title">How It Works</h2>
+      <p class="section-subtitle">Simple steps to book your next experience.</p>
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="15" r="9"/><circle cx="10.5" cy="15.5" r="1"/></svg>
+          <h3>Browse</h3>
+          <p>Explore events by category, date, and location.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+          <h3>Book</h3>
+          <p>Select your ticket type and confirm online.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 0 1-5.93 9.124M22 4L12 14.01l-3-3M7.05 9l3 3"/></svg>
+          <h3>Confirm</h3>
+          <p>Get your ticket and attend the event.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Ready to find your next event?</h2>
+      <p>Browse upcoming concerts, workshops, seminars, and university events in Karachi.</p>
+      <a href="events.html" class="btn-primary">Browse Events</a>
+    </div>
+  </section>
+  </main>
+
+  <footer >
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">Event<span>Ease</span></a>
+          <p>EventEase is a student-built event management and ticket booking website. Discover concerts, workshops, seminars and university events in one place, check every detail and book in minutes.</p>
+          <p class="footer-built">Built with HTML, CSS and JavaScript as an ICT project at IoBM, Karachi.</p>
+          <div class="footer-social">
+            <h4>Follow us</h4>
+            <div class="footer-social-icons">
+              <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+              <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="17.5" x2="17.51" y2="17.5"/></svg></a>
+              <a href="#" aria-label="X"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+              <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+              <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A2.78 2.78 0 0 0 1 9.87a2.78 2.78 0 0 0 1.94 2C5.12 18 12 18 12 18s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2A2.78 2.78 0 0 0 23 14.13a2.78 2.78 0 0 0-1.94-2z"/><polygon points="10 15 15 12 10 9"/></svg></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="my-bookings.html">My Bookings</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="events.html?category=concert">Concerts</a></li>
+            <li><a href="events.html?category=workshop">Workshops</a></li>
+            <li><a href="events.html?category=seminar">Seminars</a></li>
+            <li><a href="events.html?category=university">University</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Help</h4>
+          <ul>
+            <li><a href="faq.html">How to book</a></li>
+            <li><a href="faq.html">Cancel a booking</a></li>
+            <li><a href="my-bookings.html">Find my booking</a></li>
+            <li><a href="contact.html">Report a problem</a></li>
+            <li><a href="about.html">Meet the team</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-contact">
+          <h4>Contact Us</h4>
+          <div class="contact-item"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21"/></svg><a href="#">Institute of Business Management (IoBM), Korangi Creek, Karachi, Pakistan</a></div>
+          <div class="contact-item"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2"/></svg><a href="mailto:hello@eventease.example">hello@eventease.example</a></div>
+          <div class="contact-item"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h10a2 2 0 0 1 2 2v10l-5-5-5 5V7a2 2 0 0 1 2-2z"/></svg><a href="tel:+923000000000">+92 300 0000000</a></div>
+          <div class="contact-item"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Mon–Sat, 9 AM – 6 PM</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>Â© 2026 EventEase Â· ICT Project Â· Shuti Bai, Om Kumar &amp; Akshat Damani Â· Computer Engineering, IoBM Â· Submitted to Sir Musab</div>
+        <div class="footer-note">Bookings are saved in your browser only. No online payment is taken.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
+
+
